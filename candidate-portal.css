@@ -1,0 +1,46 @@
+
+/* Candidate Portal and end-to-end DSA workflow */
+.candidate-portal-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(290px,.85fr);gap:18px;align-items:start}
+.candidate-application-form{display:grid;gap:13px}
+.candidate-application-form label{display:grid;gap:7px;color:var(--muted);font-size:10px;font-weight:800;letter-spacing:.09em}
+.candidate-application-form label small{font-size:10px;font-weight:500;letter-spacing:0;text-transform:none}
+.candidate-application-form input,.candidate-application-form textarea,.cp-track-row input,.dsa-inline input{width:100%;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:10px;padding:11px 12px;outline:none;letter-spacing:0;font-size:13px}
+.candidate-application-form input:focus,.candidate-application-form textarea:focus,.cp-track-row input:focus,.dsa-inline input:focus{border-color:var(--violet);box-shadow:0 0 0 3px rgba(167,139,250,.12)}
+.candidate-application-form input[type=file]{padding:10px;border-style:dashed}
+.candidate-application-form textarea{resize:vertical;min-height:62px}
+.cp-file-label{padding:12px;border:1px dashed var(--line);border-radius:12px;background:rgba(167,139,250,.04)}
+.candidate-portal-side{display:grid;gap:18px}
+.cp-process-card h3,.cp-track-card h3{margin:10px 0 6px}
+.cp-process-card>p,.cp-track-card>p{color:var(--muted);font-size:12px}
+.cp-journey{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:0;counter-reset:journey}
+.cp-journey li{position:relative;padding:0 0 17px 32px;border-left:1px solid rgba(167,139,250,.35);margin-left:10px;counter-increment:journey}
+.cp-journey li:last-child{border-left-color:transparent;padding-bottom:0}
+.cp-journey li:before{content:counter(journey,decimal-leading-zero);position:absolute;left:-13px;top:0;width:25px;height:25px;border-radius:50%;display:grid;place-items:center;background:var(--panel2);border:1px solid rgba(167,139,250,.45);color:var(--violet);font-size:9px;font-weight:800}
+.cp-journey li b{display:block;font-size:12px;margin:2px 0 4px}
+.cp-journey li small{display:block;color:var(--muted);font-size:11px;line-height:1.5}
+.cp-track-row,.dsa-inline{display:flex;gap:8px;margin-top:12px}
+.cp-track-row input,.dsa-inline input{min-width:0;flex:1}
+.cp-feedback{font-size:12px;line-height:1.65;color:var(--green)}
+.cp-status-card{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:14px;background:rgba(167,139,250,.06);line-height:1.55}
+.cp-status-card h4,.cp-status-card h3{margin:8px 0 5px}
+.cp-status-card p{font-size:12px;color:var(--muted);margin:5px 0}
+.cp-status-card small{display:block;color:var(--muted);font-size:10px;margin-top:8px}
+.cp-selected{border-color:rgba(107,224,177,.45);background:rgba(107,224,177,.08)}
+.dsa-workflow-panel{margin-top:18px}
+.dsa-process-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dsa-process-card{border:1px solid var(--line);background:rgba(255,255,255,.018);border-radius:13px;padding:14px;min-width:0}
+.dsa-process-card h4{margin:8px 0 5px}
+.dsa-process-card p{font-size:11px;color:var(--muted);min-height:28px}
+.dsa-process-card>small{display:block;color:var(--muted);font-size:10px;line-height:1.5;margin-top:8px}
+.dsa-tag{display:inline-flex;border:1px solid rgba(167,139,250,.28);background:rgba(167,139,250,.1);color:var(--violet);border-radius:20px;padding:4px 8px;font-size:9px;font-weight:800;letter-spacing:.09em}
+.dsa-mini-chip{display:flex;align-items:center;gap:7px;padding:7px 9px;border-radius:8px;background:var(--panel2);border:1px solid var(--line);font-size:10px;margin:5px 0;min-width:0}
+.dsa-mini-chip b{color:var(--violet);font-size:10px}
+.dsa-mini-chip em{margin-left:auto;color:var(--green);font-style:normal;font-weight:800}
+.dsa-chip-list{max-height:160px;overflow:auto;margin:8px 0}
+.dsa-history-list{max-height:180px;overflow:auto;margin-top:8px}
+.dsa-history-item{display:grid;grid-template-columns:1fr auto;gap:3px 8px;padding:7px 0;border-bottom:1px solid var(--line);font-size:10px}
+.dsa-history-item span{color:var(--muted);text-align:right}
+.dsa-history-item small{grid-column:1/-1;color:var(--muted);font-size:9px}
+.dsa-process-card .primary-btn,.dsa-process-card .outline-btn{margin-top:5px}
+@media(max-width:900px){.candidate-portal-layout{grid-template-columns:1fr}}
+@media(max-width:600px){.dsa-process-grid{grid-template-columns:1fr}.cp-track-row,.dsa-inline{flex-wrap:wrap}.cp-track-row button,.dsa-inline button{width:100%}}

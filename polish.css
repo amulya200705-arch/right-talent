@@ -1,0 +1,23 @@
+body{background:radial-gradient(1100px 500px at 85% -10%,rgba(99,140,255,.22),transparent),radial-gradient(800px 500px at 0% 100%,rgba(83,227,244,.12),transparent),var(--bg)}
+h1,h2,h3,.sel-box h2{font-family:Sora,Manrope,Arial,sans-serif;letter-spacing:-.01em}
+.panel,.sel-box{background:linear-gradient(180deg,rgba(24,38,66,.78),rgba(14,24,43,.82));backdrop-filter:blur(8px);border:1px solid var(--line);border-top:2px solid rgba(83,227,244,.45);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.28)}
+.nav-link{transition:background .2s,transform .2s}.nav-link:hover{transform:translateX(3px)}
+.nav-link.active{box-shadow:inset 3px 0 0 var(--cyan),0 0 24px rgba(83,227,244,.12)}
+.candidate-card{transition:transform .2s,border-color .2s,box-shadow .2s}.candidate-card:hover{transform:translateY(-4px);border-color:var(--cyan);box-shadow:0 16px 36px rgba(83,227,244,.14)}
+#view-dsa button,#view-hr button,.sel-box button{transition:transform .15s,border-color .15s,background .15s}
+#view-dsa button:active,#view-hr button:active{transform:scale(.96)}
+#play,#saveBtn,#raceGo,#selGo,#sGo,#hGo,#qAdd,#hpBuild{background:linear-gradient(135deg,#2f6bff,#22c7d6)!important;border-color:transparent!important;color:#04101f!important;font-weight:700}
+.bar i{border-radius:5px 5px 0 0;transition:height .35s,background .25s}.bar.on i{box-shadow:0 0 16px var(--orange)}
+.jump{margin:4px 0 18px}.jump button{border-radius:999px;padding:6px 14px;background:var(--panel2);color:var(--text);border:1px solid var(--line);cursor:pointer}.jump button:hover{border-color:var(--cyan)}
+.lane{height:14px;border-radius:7px;background:var(--panel2);margin:8px 0;overflow:hidden}.lane i{display:block;height:100%;width:0;background:linear-gradient(90deg,#2f6bff,#6be0b1);transition:width .15s linear}
+#cmdBtn{position:fixed;right:18px;bottom:18px;z-index:40;border-radius:999px;padding:9px 16px;background:var(--panel2);color:var(--text);border:1px solid var(--cyan);cursor:pointer}
+.cmd{display:block;width:100%;text-align:left;margin-top:6px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:9px 12px;cursor:pointer}.cmd.on{border-color:var(--cyan);background:#17294a}
+.confetti{position:fixed;top:-12px;width:9px;height:14px;z-index:90;animation:fall 2.6s ease-in forwards}
+@keyframes fall{to{transform:translate(var(--dx),105vh) rotate(720deg);opacity:.9}}
+#view-hr .hide{display:none}#view-hr{max-width:1000px}#hrLogin{max-width:360px;margin:6vh auto}#hrLogin input{width:100%;margin:6px 0 12px}
+#view-hr .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}#view-hr .grid strong{display:block;font-size:28px}
+#view-hr .panel{padding:18px;margin-bottom:16px}#view-hr table{width:100%;border-collapse:collapse}#view-hr td,#view-hr th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+#view-hr input,#view-hr select,#view-hr button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 12px;font:inherit}
+#view-hr .bar{display:flex;align-items:center;gap:8px;margin:6px 0}#view-hr .bar i{display:block;height:14px;background:var(--cyan);border-radius:3px}
+#view-hr .scroll{overflow-x:auto}#view-hr nav button.on{border-color:var(--cyan)}.muted{color:var(--muted)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

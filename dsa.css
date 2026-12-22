@@ -1,0 +1,17 @@
+#view-dsa .panel{margin-bottom:18px;padding:22px}
+#view-dsa select,#view-dsa input,#view-dsa button{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
+#view-dsa button:hover,#view-dsa :focus-visible{border-color:var(--cyan)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#bars{display:flex;align-items:flex-end;gap:8px;min-height:210px;overflow-x:auto;margin:16px 0;border-bottom:1px solid var(--line)}
+.bar{flex:1;min-width:46px;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:12px}
+.bar i{width:100%;background:var(--blue)}.bar.on i{background:var(--orange)}.bar.done i{background:var(--green)}
+#stats{display:flex;flex-wrap:wrap;gap:28px}#stats strong{display:block;font-size:24px}
+.dsa-two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+#view-dsa table{width:100%;border-collapse:collapse}#view-dsa td,#view-dsa th{padding:9px;text-align:left;border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.chip{padding:4px 9px;border:1px solid var(--line);border-radius:5px;background:var(--panel2);font-size:12px}.chip.on,.bucket.on{border-color:var(--orange);outline:1px solid var(--orange)}
+.bucket{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:5px;margin-top:4px;border:1px solid var(--line);border-radius:5px}.bucket b{width:18px}.bucket em{color:var(--muted)}
+#sOut small{color:var(--muted)}
+.sel-back{position:fixed;inset:0;background:rgba(3,8,18,.78);display:none;place-items:center;z-index:50;padding:16px}.sel-back.show{display:grid}
+.sel-box{background:var(--panel);border:1px solid var(--line);border-radius:10px;max-width:560px;width:100%;max-height:92vh;overflow:auto;padding:28px}
+.sel-box h2{font-size:28px;margin:0 0 6px}.sel-box pre{white-space:pre-wrap;font:inherit;background:var(--panel2);padding:14px;border-radius:6px;border-left:3px solid var(--green)}
+.sel-box .row{margin-top:14px}.sel-box button,.sel-box select{background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:6px;padding:8px 12px}
