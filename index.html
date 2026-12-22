@@ -4,7 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d1b">
+<<<<<<< HEAD
   <title>NEXUS AI | DSA Mini Project</title>
+=======
+  <title>NEXUS AI | Talent Intelligence</title>
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,10 +16,13 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+<<<<<<< HEAD
   <link rel="stylesheet" href="dsa.css">
   <link rel="stylesheet" href="polish.css">
   <link rel="stylesheet" href="candidate-portal.css">
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&display=swap" rel="stylesheet">
+=======
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
 </head>
 <body>
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
@@ -24,15 +31,22 @@
       <a class="brand" href="#"><span class="brand-mark">N<span>✳</span></span><span>NEXUS<small>AI TALENT INTELLIGENCE</small></span></a>
       <div class="workspace-label">WORKSPACE</div>
       <nav class="nav">
+<<<<<<< HEAD
         <button class="nav-link active" data-view="dsa"><span>⇅</span> DSA Lab</button>
         <button class="nav-link" data-view="overview"><span>◫</span> Overview</button>
+=======
+        <button class="nav-link active" data-view="overview"><span>◫</span> Overview</button>
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
         <button class="nav-link" data-view="candidates"><span>◎</span> Candidates <b id="navCandidateCount">06</b></button>
         <button class="nav-link" data-view="matching"><span>⌘</span> Talent matching</button>
         <button class="nav-link" data-view="insights"><span>▥</span> Insights</button>
       </nav>
       <div class="sidebar-divider"></div>
       <div class="workspace-label">TOOLS</div>
+<<<<<<< HEAD
       <button class="nav-link" data-view="hr"><span>▦</span> HR Portal</button>
+=======
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
       <nav class="nav">
         <button class="nav-link" data-view="job"><span>▤</span> Job requirements</button>
         <button class="nav-link" data-view="reports"><span>↗</span> Reports & exports</button>
@@ -42,7 +56,10 @@
         <button class="nav-link" data-view="interview"><span>✧</span> Interview studio</button>
         <button class="nav-link" data-view="resumecoach"><span>✎</span> Resume assistant</button>
         <button class="nav-link" data-view="pipeline"><span>▣</span> Pipeline tracker</button>
+<<<<<<< HEAD
         <button class="nav-link" data-view="candidate"><span>♙</span> Candidate Portal</button>
+=======
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
         <button class="nav-link" data-view="assistant"><span>◌</span> Recruiter assistant</button>
       </nav>
       <div class="sidebar-bottom">
@@ -54,6 +71,7 @@
     <main class="main">
       <header class="topbar">
         <button class="mobile-menu" id="mobileMenu">☰</button>
+<<<<<<< HEAD
         <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">DSA Lab</strong></div>
         <div class="top-actions"><span class="live-status"><i></i> SYSTEM LIVE</span><button class="icon-btn" id="themeToggle" title="Toggle contrast">◐</button><div class="top-avatar">HR</div></div>
       </header>
@@ -68,6 +86,13 @@
 </section>
 <section class="view" id="view-hr"><div id="hrLogin"><h1 id="lt">HR Portal</h1><p class="muted" id="ls"></p><form id="lf"><label>Username<input id="u" autocomplete="username" required></label><label>Password<input id="p" type="password" autocomplete="current-password" required></label><label id="cfw" class="hide">Confirm password<input id="p2" type="password" autocomplete="new-password"></label><button id="lb">Sign in</button><p id="le" role="alert"></p></form></div><div id="hrApp" class="hide"><div class="row"><nav id="hrTabs" class="row"></nav><button id="out">Sign out</button></div><div id="hrMain"></div></div></section>
 <section class="view" id="view-overview">
+=======
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span class="live-status"><i></i> SYSTEM LIVE</span><button class="icon-btn" id="themeToggle" title="Toggle contrast">◐</button><div class="top-avatar">HR</div></div>
+      </header>
+
+      <section class="view active" id="view-overview">
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
         <div class="page-heading">
           <div><div class="eyebrow"><span class="eyebrow-line"></span> TALENT INTELLIGENCE PLATFORM</div><h1>Find the <span class="gradient-text">right talent.</span></h1><p class="subheading">A clearer view of people, potential and role fit.</p></div>
           <button class="primary-btn" id="goUpload"><span>＋</span> Add candidates</button>
@@ -145,6 +170,7 @@
       </section>
 
       <section class="view" id="view-pipeline">
+<<<<<<< HEAD
         <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> RECRUITMENT WORKFLOW</div><h1>Pipeline <span class="gradient-text">tracker.</span></h1><p class="subheading">Track applications from submission through recruiter review and final decision.</p></div></div>
         <article class="panel"><div class="panel-heading"><div><h3>Candidate stages</h3><p>Update a candidate's stage using the dropdown.</p></div></div><div id="pipelineList" class="pipeline-list"></div></article>
         <article class="panel dsa-workflow-panel">
@@ -156,6 +182,10 @@
             <div class="dsa-process-card"><span class="dsa-tag">LINKED LIST</span><h4>Stage history</h4><p>Chronological application-stage events.</p><div id="dsaHistoryView" class="dsa-history-list"></div></div>
           </div>
         </article>
+=======
+        <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> RECRUITMENT WORKFLOW</div><h1>Pipeline <span class="gradient-text">tracker.</span></h1><p class="subheading">Track demo application stages locally during this browser session.</p></div></div>
+        <article class="panel"><div class="panel-heading"><div><h3>Candidate stages</h3><p>Update a candidate's stage using the dropdown.</p></div></div><div id="pipelineList" class="pipeline-list"></div></article>
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
       </section>
 
       <section class="view" id="view-assistant">
@@ -163,6 +193,7 @@
         <article class="panel chat-panel"><div id="chatMessages" class="chat-messages"><div class="chat-bubble bot">Hello! Ask me about top matches, missing role skills, candidate counts or interview preparation. I use only the data in this browser session.</div></div><form id="chatForm" class="chat-form"><input id="chatInput" autocomplete="off" placeholder="Ask about your candidate pool..."><button class="primary-btn" type="submit">Send ↗</button></form><p class="micro-note">This is a rule-based demo assistant, not a connected generative AI service.</p></article>
       </section>
 
+<<<<<<< HEAD
       <section class="view" id="view-candidate">
         <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> CANDIDATE SELF-SERVICE</div><h1>Your next step <span class="gradient-text">starts here.</span></h1><p class="subheading">Create your candidate profile, submit an application and follow its progress.</p></div><span class="muted-tag">CANDIDATE PORTAL</span></div>
         <div class="candidate-portal-layout">
@@ -197,6 +228,8 @@
         </div>
       </section>
 
+=======
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
       <footer class="footer"><span>© 2026 NEXUS AI <i>·</i> TALENT INTELLIGENCE</span><span>BUILT FOR BETTER HUMAN DECISIONS <b>✳</b></span></footer>
     </main>
   </div>
@@ -205,11 +238,14 @@
   <div class="modal-backdrop" id="candidateModal"><div class="modal candidate-modal"><button class="modal-close" data-close="candidateModal">×</button><div id="candidateDetail"></div></div></div>
   <div class="toast" id="toast"></div>
   <script src="script.js"></script>
+<<<<<<< HEAD
   <script src="dsa.js"></script>
   <script src="dsa2.js"></script>
   <script src="select.js"></script>
   <script src="hr.js"></script>
   <script src="extras.js"></script>
   <script src="candidate-portal.js"></script>
+=======
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
 </body>
 </html>

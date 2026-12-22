@@ -13,7 +13,11 @@ let candidates = demoCandidates.map(c=>({...c,match:0,matched:[],missing:[],reco
 let role = {title:'Frontend Developer',department:'Product Engineering',type:'Full-time',skills:['JavaScript','React','HTML','CSS','Git','REST API'],description:'Build accessible, responsive web applications. Collaborate with design and backend teams, write maintainable code and improve user experience.'};
 let charts = {};
 let selectedFiles = [];
+<<<<<<< HEAD
 let currentView='dsa';
+=======
+let currentView='overview';
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
 
 function normalize(s){return (s||'').toLowerCase().replace(/[^a-z0-9+#.]/g,' ').replace(/\s+/g,' ').trim()}
 function canonicalSkill(s){return normalize(s).replace(/\bjs\b/g,'javascript').replace(/\breactjs\b/g,'react').replace(/\bnodejs\b/g,'node js')}
@@ -35,7 +39,11 @@ function refreshScores(){candidates=candidates.map(scoreCandidate);renderAll()}
 function initials(n){return n.split(' ').map(x=>x[0]).slice(0,2).join('').toUpperCase()}
 function escapeHTML(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),2800)}
+<<<<<<< HEAD
 function setView(name){currentView=name;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${name}`));$$('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('#crumb').textContent=({hr:'HR Portal',dsa:'DSA Lab',overview:'Overview',candidates:'Candidates',matching:'Talent matching',insights:'Insights',job:'Job requirements',reports:'Reports & exports',leaderboard:'Smart leaderboard',skillgap:'Skill gap analyzer',compare:'Compare candidates',interview:'Interview studio',resumecoach:'Resume assistant',pipeline:'Pipeline tracker',assistant:'Recruiter assistant',candidate:'Candidate Portal'})[name]||'Overview';$('#sidebar').classList.remove('open');if(name==='insights')renderInsights();if(name==='matching'){renderMatchAnalysis();renderExplainableEvidence()}if(name==='leaderboard')renderLeaderboard();if(name==='skillgap')renderSkillGaps();if(name==='compare'){renderCompareSelectors();renderComparison()}if(name==='resumecoach')renderCoachCandidates();if(name==='pipeline')renderPipeline()}
+=======
+function setView(name){currentView=name;$$('.view').forEach(v=>v.classList.toggle('active',v.id===`view-${name}`));$$('.nav-link').forEach(b=>b.classList.toggle('active',b.dataset.view===name));$('#crumb').textContent=({overview:'Overview',candidates:'Candidates',matching:'Talent matching',insights:'Insights',job:'Job requirements',reports:'Reports & exports',leaderboard:'Smart leaderboard',skillgap:'Skill gap analyzer',compare:'Compare candidates',interview:'Interview studio',resumecoach:'Resume assistant',pipeline:'Pipeline tracker',assistant:'Recruiter assistant'})[name]||'Overview';$('#sidebar').classList.remove('open');if(name==='insights')renderInsights();if(name==='matching'){renderMatchAnalysis();renderExplainableEvidence()}if(name==='leaderboard')renderLeaderboard();if(name==='skillgap')renderSkillGaps();if(name==='compare'){renderCompareSelectors();renderComparison()}if(name==='resumecoach')renderCoachCandidates();if(name==='pipeline')renderPipeline()}
+>>>>>>> 561dd2087d87bf6b89d5300343fd27e35ad45b44
 $$('.nav-link').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
 $$('[data-goto]').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.goto)));
 $('#mobileMenu').addEventListener('click',()=>$('#sidebar').classList.toggle('open'));
